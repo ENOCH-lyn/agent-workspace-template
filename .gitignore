@@ -1,0 +1,23 @@
+# 任务域各自是独立 git 仓库，根仓库只跟踪元内容
+/tasks/*
+!/tasks/.gitkeep
+
+# 本地凭据：整目录忽略，仅 README 说明可入库
+/secrets/*
+!/secrets/README.md
+
+# 中间产物
+**/tmp/*
+!**/tmp/.gitkeep
+
+# 运行时/编辑器噪声
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log
+*.tmp
+~$*
+.vscode/
+.idea/
+__pycache__/
+*.pyc
